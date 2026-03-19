@@ -1,0 +1,20 @@
+[
+    {
+        "username": "John Doe",
+        "password": "ThisIsNotAPassword",
+        "shouldPass": true,
+        "description": "Valid credentials"
+    },
+    // {
+    //     "username": "InvalidUser",
+    //     "password": "WrongPassword",
+    //     "shouldPass": false,
+    //     "description": "Invalid credentials"
+    // },
+    // {
+    //     "username": "",
+    //     "password": "",
+    //     "shouldPass": false,
+    //     "description": "Empty credentials"
+    // }
+]
